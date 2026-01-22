@@ -1,0 +1,7 @@
+{
+  "name": "CineBot - AI Movie Concierge",
+  "description": "A luxury movie ticket booking experience powered by Gemini AI, featuring conversational booking, real-time movie search, and interactive seat selection.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
